@@ -12,6 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CreaturesRouteImport } from './routes/creatures'
 import { Route as DiscoverRouteImport } from './routes/discover'
+import { Route as GamesRouteImport } from './routes/games'
+import { Route as GlossaryRouteImport } from './routes/glossary'
+import { Route as JournalRouteImport } from './routes/journal'
 import { Route as TimeRouteImport } from './routes/time'
 import { Route as CreaturesIdRouteImport } from './routes/creatures.$id'
 import { Route as DiscoverIndexRouteImport } from './routes/discover.index'
@@ -35,6 +38,21 @@ const CreaturesRoute = CreaturesRouteImport.update({
 const DiscoverRoute = DiscoverRouteImport.update({
   id: '/discover',
   path: '/discover',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GamesRoute = GamesRouteImport.update({
+  id: '/games',
+  path: '/games',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GlossaryRoute = GlossaryRouteImport.update({
+  id: '/glossary',
+  path: '/glossary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JournalRoute = JournalRouteImport.update({
+  id: '/journal',
+  path: '/journal',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TimeRoute = TimeRouteImport.update({
@@ -87,6 +105,9 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/creatures': typeof CreaturesRouteWithChildren
   '/discover': typeof DiscoverRouteWithChildren
+  '/games': typeof GamesRoute
+  '/glossary': typeof GlossaryRoute
+  '/journal': typeof JournalRoute
   '/time': typeof TimeRouteWithChildren
   '/creatures/$id': typeof CreaturesIdRoute
   '/discover/extinction': typeof DiscoverExtinctionRoute
@@ -100,6 +121,9 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/creatures': typeof CreaturesRouteWithChildren
+  '/games': typeof GamesRoute
+  '/glossary': typeof GlossaryRoute
+  '/journal': typeof JournalRoute
   '/time': typeof TimeRouteWithChildren
   '/creatures/$id': typeof CreaturesIdRoute
   '/discover/extinction': typeof DiscoverExtinctionRoute
@@ -115,6 +139,9 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/creatures': typeof CreaturesRouteWithChildren
   '/discover': typeof DiscoverRouteWithChildren
+  '/games': typeof GamesRoute
+  '/glossary': typeof GlossaryRoute
+  '/journal': typeof JournalRoute
   '/time': typeof TimeRouteWithChildren
   '/creatures/$id': typeof CreaturesIdRoute
   '/discover/extinction': typeof DiscoverExtinctionRoute
@@ -131,6 +158,9 @@ export interface FileRouteTypes {
     | '/'
     | '/creatures'
     | '/discover'
+    | '/games'
+    | '/glossary'
+    | '/journal'
     | '/time'
     | '/creatures/$id'
     | '/discover/extinction'
@@ -144,6 +174,9 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/creatures'
+    | '/games'
+    | '/glossary'
+    | '/journal'
     | '/time'
     | '/creatures/$id'
     | '/discover/extinction'
@@ -158,6 +191,9 @@ export interface FileRouteTypes {
     | '/'
     | '/creatures'
     | '/discover'
+    | '/games'
+    | '/glossary'
+    | '/journal'
     | '/time'
     | '/creatures/$id'
     | '/discover/extinction'
@@ -173,6 +209,9 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CreaturesRoute: typeof CreaturesRouteWithChildren
   DiscoverRoute: typeof DiscoverRouteWithChildren
+  GamesRoute: typeof GamesRoute
+  GlossaryRoute: typeof GlossaryRoute
+  JournalRoute: typeof JournalRoute
   TimeRoute: typeof TimeRouteWithChildren
   LessonsLessonIdRoute: typeof LessonsLessonIdRoute
 }
@@ -198,6 +237,27 @@ declare module '@tanstack/react-router' {
       path: '/discover'
       fullPath: '/discover'
       preLoaderRoute: typeof DiscoverRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/games': {
+      id: '/games'
+      path: '/games'
+      fullPath: '/games'
+      preLoaderRoute: typeof GamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/glossary': {
+      id: '/glossary'
+      path: '/glossary'
+      fullPath: '/glossary'
+      preLoaderRoute: typeof GlossaryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journal': {
+      id: '/journal'
+      path: '/journal'
+      fullPath: '/journal'
+      preLoaderRoute: typeof JournalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/time': {
@@ -312,6 +372,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CreaturesRoute: CreaturesRouteWithChildren,
   DiscoverRoute: DiscoverRouteWithChildren,
+  GamesRoute: GamesRoute,
+  GlossaryRoute: GlossaryRoute,
+  JournalRoute: JournalRoute,
   TimeRoute: TimeRouteWithChildren,
   LessonsLessonIdRoute: LessonsLessonIdRoute,
 }

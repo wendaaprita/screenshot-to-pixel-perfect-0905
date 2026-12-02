@@ -9,12 +9,13 @@
 
 ## Remaining for this build
 - [ ] Add 80 dataset-derived questions to reach 200 total quiz questions (currently 80 multiple choice + 40 true/false)
-- [ ] Build playable Knowledge Quest screens for all seven game modes, including difficulty, scoring, explanations, and history
-- [ ] Build My Journal with progress, achievements, bookmarks, favorites, notes, and reset confirmation
-- [ ] Build the searchable alphabetical Glossary
+- [ ] Finish playable Knowledge Quest rounds for all seven modes, including difficulty, scoring, explanations, and history (the Games route is still a placeholder)
+- [ ] Finish My Journal with bookmarks, favorites, note editing/deletion, and reset confirmation (the route still needs these actions)
+- [x] Build the searchable alphabetical Glossary
 - [ ] Add unique head metadata and route tests for every new page
 - [ ] Add Capacitor setup and a generated Android Studio project, with app icon, offline assets, build scripts, and APK/AAB instructions
 - [ ] Verify routes, interactive flows, and preview diagnostics
 
 ## Google Play release
-- [ ] App ID and Play Console listing/signing details require the owner's final choices and account
+- [x] App ID confirmed as `com.prehistoriceduexplorer.app`
+- [ ] Play Console listing and signing details require the owner's account and release credentials
