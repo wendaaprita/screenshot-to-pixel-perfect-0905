@@ -1,32 +1,20 @@
 # Roadmap — Prehistoric Edu Explorer
 
-## Foundation
-- [x] Design system (earthy palette, fonts, tokens) in src/styles.css
-- [ ] Local fonts bundled (no remote resources)
-- [ ] Shared data types (src/data/types.ts)
+## Complete
+- [x] Earthy design system, local Fraunces/Work Sans fonts, and shared data types
+- [x] Geological eras and periods, 80 creature profiles, and 58 lessons across five modules
+- [x] Six environments, fossil lab, human origins, five extinctions, 100 glossary terms, and 25 achievements
+- [x] Home, Time Explorer, Creaturepedia, Discoveries, lesson pages, and six-tab navigation
+- [x] Offline localStorage progress store and game-round generators
 
-## Content datasets (bundled locally, no backend)
-- [ ] Geological eras + periods (Time Explorer)
-- [ ] 80+ creature profiles (Creaturepedia)
-- [ ] 45+ lessons across 5 modules
-- [ ] 6 prehistoric environments with discovery points
-- [ ] Fossil lab content (fossil types, activities)
-- [ ] Human origins + hominin data
-- [ ] 5 mass extinction events
-- [ ] 100 glossary terms, 25 achievements
-- [ ] 200+ quiz questions (hand-written + generated from datasets)
+## Remaining for this build
+- [ ] Add 80 dataset-derived questions to reach 200 total quiz questions (currently 80 multiple choice + 40 true/false)
+- [ ] Build playable Knowledge Quest screens for all seven game modes, including difficulty, scoring, explanations, and history
+- [ ] Build My Journal with progress, achievements, bookmarks, favorites, notes, and reset confirmation
+- [ ] Build the searchable alphabetical Glossary
+- [ ] Add unique head metadata and route tests for every new page
+- [ ] Add Capacitor setup and a generated Android Studio project, with app icon, offline assets, build scripts, and APK/AAB instructions
+- [ ] Verify routes, interactive flows, and preview diagnostics
 
-## App
-- [ ] Bottom navigation (Home, Time Explorer, Creaturepedia, Discoveries, My Journal)
-- [ ] Home dashboard (daily fact, featured discoveries, progress)
-- [ ] Time Explorer (timeline + period/era lessons)
-- [ ] Creaturepedia (search, categories, favorites, compare)
-- [ ] Discoveries hub: World Explorer, Fossil Lab, Human Origins, Mass Extinction
-- [ ] Knowledge Quest games (quiz, true/false, who-am-I, fossil ID, timeline, matching, daily trivia) with difficulty + scoring
-- [ ] My Journal (points, badges, bookmarks, notes, stats, reset)
-- [ ] localStorage persistence + reset-data option
-- [ ] Head metadata for every route
-
-## Export
-- [ ] Capacitor config + build instructions for Android APK/AAB
-- [ ] README notes on offline behavior
+## Google Play release
+- [ ] App ID and Play Console listing/signing details require the owner's final choices and account
